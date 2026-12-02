@@ -1,0 +1,49 @@
+// Zed keymap: NetBeans-style bindings ported from GoLand keymap "timo custom"
+// (parent: NetBeans 6.5). Only actions that exist in Zed are mapped.
+// Docs: https://zed.dev/docs/key-bindings
+[
+  {
+    "context": "Editor && mode == full",
+    "bindings": {
+      // --- NetBeans defaults ---
+      "ctrl-e": "editor::DeleteLine",
+      "ctrl-shift-up": "editor::DuplicateLineUp",
+      "ctrl-shift-down": "editor::DuplicateLineDown",
+      "alt-shift-up": "editor::MoveLineUp",
+      "alt-shift-down": "editor::MoveLineDown",
+      "ctrl-r": "editor::Rename",
+      "ctrl-g": "go_to_line::Toggle",
+      "ctrl-f12": "outline::Toggle",
+
+      // --- navigation (NetBeans) ---
+      "ctrl-b": "editor::GoToDefinition",
+      "ctrl-alt-b": "editor::GoToImplementation",
+      "ctrl-shift-b": "editor::GoToTypeDefinition",
+      "alt-f7": "editor::FindAllReferences",
+      "ctrl-shift-space": "editor::ShowSignatureHelp",
+      "alt-enter": "editor::ToggleCodeActions",
+      "ctrl-shift-i": "editor::ToggleCodeActions",
+      "ctrl-alt-left": "pane::GoBack",
+      "ctrl-alt-right": "pane::GoForward",
+      "alt-j": "editor::SelectNext",
+      "ctrl-alt-shift-j": "editor::SelectAllMatches",
+      "ctrl-k": "editor::SelectNext",
+      "ctrl-shift-k": "editor::SelectPrevious",
+
+      // --- overrides from "timo custom" ---
+      "alt-shift-j": "editor::JoinLines",
+      // JetBrains "meta" = Super on Linux; change to ctrl-shift-f if this was meant as Cmd on macOS
+      "shift-super-f": "editor::Format"
+    }
+  },
+  {
+    "bindings": {
+      "alt-shift-o": "file_finder::Toggle",
+      "ctrl-o": "project_symbols::Toggle",
+      "ctrl-shift-f": "pane::DeploySearch",
+      "ctrl-shift-s": "workspace::SaveAll",
+      // stand-in for JetBrains double-shift (Zed can't bind modifier-only taps)
+      "shift shift": "command_palette::Toggle"
+    }
+  }
+]

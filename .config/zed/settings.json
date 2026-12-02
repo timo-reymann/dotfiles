@@ -1,0 +1,148 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "proxy": "",
+  "disable_ai": true,
+  "diff_view_style": "unified",
+  "agent": {
+    "button": false,
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "starts_open": true,
+    "dock": "right"
+  },
+  "terminal": {
+    "show_count_badge": false,
+    "flexible": true
+  },
+  "focus_follows_mouse": {
+    "enabled": true
+  },
+  "centered_layout": {
+    "left_padding": 0.4
+  },
+  "bottom_dock_layout": "full",
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": false
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": false
+  },
+  "title_bar": {
+    "open_menus_on_hover": true,
+    "show_branch_status_icon": true
+  },
+  "edit_predictions": {
+    "button": false
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "active_encoding_button": "enabled"
+  },
+  "use_display_p3": true,
+  "text_rendering_mode": "subpixel",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "icon_theme": "JetBrains New UI Icons (Dark)",
+  "buffer_font_family": "JetBrains Mono",
+  "buffer_font_features": {
+    "calt": true
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": "Dark Material Dracula",
+  "project_panel": {
+    "sort_mode": "mixed",
+    "hide_hidden": false,
+    "hide_root": false,
+    "git_status_indicator": true,
+    "diagnostic_badges": false,
+    "bold_folder_labels": false,
+    "indent_size": 23.0,
+    "entry_spacing": "standard",
+    "default_width": 300.0,
+    "dock": "left",
+    "starts_open": true,
+    "auto_reveal_entries": true
+  },
+  "autosave": "on_focus_change",
+  "show_completion_documentation": true,
+  "preview_tabs": {
+    "enabled": true
+  },
+  "inlay_hints": {
+    "enabled": true
+  },
+  "git": {
+    "commit_view": {
+      "expand_description": true
+    },
+    "auto_fetch": {
+      "enabled": true
+    },
+    "date_format": "YYYY-MM-DD HH:MM",
+    "inline_blame": {
+      "show_commit_summary": false,
+      "enabled": true
+    }
+  },
+  "toolbar": {
+    "breadcrumbs": true
+  },
+  "indent_guides": {
+    "enabled": true
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "notification_panel": {
+    "button": false
+  },
+  "chat_panel": {
+    "button": "never"
+  },
+  "languages": {
+    "Go": {
+      "format_on_save": "on",
+      "code_actions_on_format": {
+        "source.organizeImports": true
+      }
+    }
+  },
+  "auto_install_extensions": {
+    "csharp": true,
+    "csv": true,
+    "dark-material-dracula": true,
+    "darcula-dark": true,
+    "dockerfile": true,
+    "html": true,
+    "ini": true,
+    "jetbrains-darcula-theme-by-bronya0": true,
+    "jetbrains-new-ui-icons": true,
+    "kotlin": true,
+    "make": true,
+    "php": true,
+    "python-requirements": true,
+    "sql": true,
+    "svelte": true,
+    "terraform": true,
+    "toml": true,
+    "vue": true,
+    "xml": true
+  },
+}
