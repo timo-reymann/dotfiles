@@ -46,7 +46,8 @@
   },
   "status_bar": {
     "show_active_file": false,
-    "active_encoding_button": "enabled"
+    "active_encoding_button": "enabled",
+    "active_language_button": true
   },
   "use_display_p3": true,
   "text_rendering_mode": "subpixel",
@@ -65,7 +66,7 @@
   },
   "ui_font_size": 16,
   "buffer_font_size": 15,
-  "theme": "Dark Material Dracula",
+  "theme": "JetBrains Islands Dark",
   "project_panel": {
     "sort_mode": "mixed",
     "hide_hidden": false,
@@ -95,7 +96,7 @@
     "auto_fetch": {
       "enabled": true
     },
-    "date_format": "YYYY-MM-DD HH:MM",
+    "date_format": "iso",
     "inline_blame": {
       "show_commit_summary": false,
       "enabled": true
@@ -128,12 +129,14 @@
     "csharp": true,
     "csv": true,
     "dark-material-dracula": true,
-    "darcula-dark": true,
     "dockerfile": true,
+    "gotmpl": true,
+    "helm": true,
     "html": true,
     "ini": true,
     "jetbrains-darcula-theme-by-bronya0": true,
     "jetbrains-new-ui-icons": true,
+    "jetbrains-themes": true,
     "kotlin": true,
     "make": true,
     "php": true,

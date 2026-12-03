@@ -32,8 +32,7 @@
 
       // --- overrides from "timo custom" ---
       "alt-shift-j": "editor::JoinLines",
-      // JetBrains "meta" = Super on Linux; change to ctrl-shift-f if this was meant as Cmd on macOS
-      "shift-super-f": "editor::Format"
+      "alt-shift-f": "editor::Format"
     }
   },
   {
@@ -42,8 +41,8 @@
       "ctrl-o": "project_symbols::Toggle",
       "ctrl-shift-f": "pane::DeploySearch",
       "ctrl-shift-s": "workspace::SaveAll",
-      // stand-in for JetBrains double-shift (Zed can't bind modifier-only taps)
-      "shift shift": "command_palette::Toggle"
+      // JetBrains double-shift stand-in: open file (command palette stays on ctrl-shift-p)
+      "shift shift": "file_finder::Toggle"
     }
   }
 ]
