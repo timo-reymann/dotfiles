@@ -66,6 +66,8 @@
   },
   "ui_font_size": 16,
   "buffer_font_size": 15,
+  "soft_wrap": "bounded",
+  "preferred_line_length": 120,
   "theme": "JetBrains Islands Dark",
   "project_panel": {
     "sort_mode": "mixed",
