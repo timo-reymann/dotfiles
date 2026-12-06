@@ -6,7 +6,7 @@
     email = timo.reymann@deepl.com
 {% else %}
     email = mail@timo-reymann.de
-    signingkey = 841A0138
+    signingkey = A7CA188B6E80F8C506774649821DCAFB2FAD020D
 {% endif %}
 
 [commit]
