@@ -19,6 +19,11 @@ A7668420A3C95BD670B47D0A7787CC59-screenshot-translation=none,none,Screenshot tra
 A7668420A3C95BD670B47D0A7787CC59-trigger-translation=none,none,Translate text
 _k_friendly_name=Google Chrome
 
+[discord]
+_k_friendly_name=Discord
+discord-toggle-camera=Ctrl+Alt+V,Ctrl+Alt+V,Toggle Camera
+discord-toggle-mute=Ctrl+Alt+U,Ctrl+Alt+U,Toggle Mute
+
 [kaccess]
 Toggle Screen Reader On and Off=Meta+Alt+S,Meta+Alt+S,Toggle Screen Reader On and Off
 _k_friendly_name=Accessibility
