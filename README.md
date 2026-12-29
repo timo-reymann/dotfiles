@@ -8,9 +8,7 @@ dotfiles
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/dotfiles)](https://github.com/timo-reymann/dotfiles/blob/main/LICENSE)
 
-<p align="center">
 Welcome to my home directory (or at least the important gears).
-</p>
 
 ## Background
 
