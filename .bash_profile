@@ -162,3 +162,9 @@ if [[ "$ASCIINEMA_RECORD" == "1" ]]; then
 fi
 
 [ "$TERMINAL_EMULATOR" != "JetBrains-JediTerm" ] && tty -s && [[ $SHLVL -lt 2 ]] && fastfetch
+
+### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
+export PATH="/Users/phpe/.rd/bin:$PATH"
+### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)
+
+alias assume=". assume"
